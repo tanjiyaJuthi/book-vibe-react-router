@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Playfair Display", serif;
+}
+
+.book-container .book-tittle p,
+.book-container .tag-rating *,
+.book-details-container p,
+.book-details-container span,
+.book-details-container div,
+.work-sans-font {
+    font-family: "Work Sans", sans-serif;
+}
+
+.react-tabs__tab-list{
+    border-bottom-color: #e5e7eb;
+}
+
+.react-tabs__tab {
+    color: #afb1b5;
+}
