@@ -1,7 +1,5 @@
 ## Book Vibe
 
-A project of [Programming Hero](https://github.com/ProgrammingHero1/book-vibe-resources)
-
 ### Feature
 
 1. Load data from API
